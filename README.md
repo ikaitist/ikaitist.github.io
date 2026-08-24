@@ -1,6 +1,6 @@
 # 个人博客
 
-记录技术成长、AI 实践、光影瞬间与日常思考的个人数字花园。
+记录技术成长、AI 实践、光影瞬间与日常思考的个人博客。
 
 基于 [VitePress](https://vitepress.dev/) 构建，部署于 [GitHub Pages](https://pages.github.com/)。
 
