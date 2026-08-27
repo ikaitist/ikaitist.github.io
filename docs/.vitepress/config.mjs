@@ -20,7 +20,8 @@ export default defineConfig({
       { text: 'AI', link: '/ai/' },
       { text: '摄影', link: '/photo/' },
       { text: '生活', link: '/life/' },
-      { text: '工具箱', link: '/tools/' }
+      { text: '工具箱', link: '/tools/' },
+      { text: '关于', link: '/about' }
     ],
 
     sidebar: {
